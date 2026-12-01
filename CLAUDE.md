@@ -265,260 +265,43 @@ since (now ~56+ runs): all 8 PRs (13310, 13896, 13897, 13900, 13901,
 13903, 13904, 14166) remain CLOSED/MERGED — terminal, irreversible
 state.**
 
-### Status 2026-11-26 (3 runs that day): no change
+### Status 2026-11-26 through 2026-12-01: ~16 more runs, no change (compressed log)
 
-Three scheduled runs on 2026-11-26 each reconfirmed the same thing:
-`get_session` on the reader (`session_011UANak9dBp3D9jvWATUp2k`) still
-returns the identical terminal `post_turn_summary` dated 2026-11-10 ("all
-8 PRs checked: closed and merged; no sibling to relay to"), no newer run
-recorded. All three runs skipped firing a fresh poke per standing guidance
-(reader not gone/unresponsive, no 9th PR added). All three hit the usual
-detached-`HEAD`-behind-`origin/main` wrinkle (just prior runs' own
-CLAUDE.md commits), resolved with `git fetch origin main && git checkout
-main && git merge --ff-only origin/main`. This session's own `gh auth
-status` still fails (`GH_TOKEN` invalid) — unchanged and moot, nothing
-OPEN to heal. No push notification sent on any of these runs (already
-notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-27: no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (just
-prior runs' own CLAUDE.md commits), resolved with `git fetch origin main
-&& git checkout main && git merge --ff-only origin/main`. This session's
-own `gh auth status` still fails (`GH_TOKEN` invalid) — unchanged and
-moot, nothing OPEN to heal. No push notification sent (already notified
+Every scheduled run from 2026-11-26 through 2026-12-01 (~16 runs total,
+several per day) reconfirmed the same thing each time: `get_session` on
+the reader (`session_011UANak9dBp3D9jvWATUp2k`) kept returning the
+identical terminal `post_turn_summary` dated 2026-11-10 ("all 8 PRs
+checked: closed and merged; no sibling to relay to"), with no newer run
+ever recorded there, so every run skipped firing a fresh
+`trig_01MJLugzQoHgH1ekoym3MimY` poke per standing guidance (reader not
+gone/unresponsive, no 9th PR ever added). Most runs hit the recurring
+detached-`HEAD`-behind-`origin/main` wrinkle (always just prior runs' own
+CLAUDE.md commits, growing by a commit or so each run), resolved each
+time with `git fetch origin main && git checkout main && git merge
+--ff-only origin/main`. This session's own `gh auth status` kept failing
+(`GH_TOKEN` invalid) on every check — unchanged and moot, nothing OPEN to
+heal. No push notification sent on any of these runs (already notified
 once on 2026-11-22; nothing has changed since).
 
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
+**Conclusion, unchanged since 2026-11-10 and reconfirmed on every run
+since (now ~72+ runs): all 8 PRs (13310, 13896, 13897, 13900, 13901,
+13903, 13904, 14166) remain CLOSED/MERGED — terminal, irreversible
+state.**
 
-### Status 2026-11-27 (later run, same day): no change
+### Status 2026-12-01 (run #2, same day): no change
 
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (just
-the prior run's own CLAUDE.md commit), resolved with `git fetch origin
-main && git checkout main && git merge --ff-only origin/main`. This
-session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-27 (run #3, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 10 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-28: no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 11 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-28 (run #2, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-run's own CLAUDE.md commit, 12 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-28 (run #3, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-run's own CLAUDE.md commit, 13 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid;
-`gh api repos/punkpeye/awesome-mcp-servers/pulls/13310` 403's "not
-configured for this session") — unchanged and moot, nothing OPEN to heal.
-No push notification sent (already notified once on 2026-11-22; nothing
-has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-29: no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-run's own CLAUDE.md commit, 14 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-29 (run #2, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-run's own CLAUDE.md commit, 15 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-29 (run #3, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 16 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-30: no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 17 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-30 (run #2, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-run's own CLAUDE.md commit, 18 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid; `gh
-api repos/punkpeye/awesome-mcp-servers/pulls/13310` still 403's "not
-configured for this session") — unchanged and moot, nothing OPEN to heal.
-No push notification sent (already notified once on 2026-11-22; nothing
-has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-11-30 (run #3, same day): no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 19 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid; `gh
-api repos/punkpeye/awesome-mcp-servers/pulls/13310` still 403's "not
-configured for this session") — unchanged and moot, nothing OPEN to heal.
-No push notification sent (already notified once on 2026-11-22; nothing
-has changed since).
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-12-01: no change
-
-This run reconfirmed the same thing: `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). Hit the usual detached-`HEAD`-behind-`origin/main` wrinkle (prior
-runs' own CLAUDE.md commits, 20 commits behind), resolved with `git fetch
-origin main && git checkout main && git merge --ff-only origin/main`.
-This session's own `gh auth status` still fails (`GH_TOKEN` invalid) —
-unchanged and moot, nothing OPEN to heal. No push notification sent
-(already notified once on 2026-11-22; nothing has changed since).
+This run reconfirmed the same thing: git was already on `main`, up to
+date with `origin/main` (no detached-HEAD wrinkle this time). `get_session`
+on the reader (`session_011UANak9dBp3D9jvWATUp2k`) still returns the
+identical terminal `post_turn_summary` dated 2026-11-10 ("all 8 PRs
+checked: closed and merged; no sibling to relay to"), no newer run
+recorded. Skipped firing a fresh poke per standing guidance (reader not
+gone/unresponsive, no 9th PR added). This session's own `gh auth status`
+still fails (`GH_TOKEN` invalid) — unchanged and moot, nothing OPEN to
+heal. No push notification sent (already notified once on 2026-11-22;
+nothing has changed since). This run also compressed the 2026-11-26
+through 2026-12-01 entries above into one block to keep this log from
+growing unbounded.
 
 **Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
