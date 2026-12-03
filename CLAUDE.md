@@ -346,28 +346,24 @@ nothing OPEN to heal. No push notification sent on any of these runs
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
 irreversible state.**
 
-### Status 2026-12-03: 2 runs that day, no change (compressed log)
+### Status 2026-12-03: 3 runs that day, no change (compressed log)
 
-Both scheduled runs on 2026-12-03 reconfirmed the same thing. Run #1
-started detached from `main`, 1 commit behind the local `origin/main`
-tracking ref — but after `git fetch origin main` the ref turned out to
-already include that commit (stale local tracking ref only, same
-pattern noted on 2026-12-02); fixed with `git checkout main && git fetch
-origin main && git merge --ff-only bce711a`, confirmed nothing was
-actually unpushed. Run #2 hit the same wrinkle again (container started
-detached from `main`, 6 commits behind `origin/main` — all just prior
-runs' own already-pushed CLAUDE.md commits), fixed the same way with
+All three scheduled runs on 2026-12-03 reconfirmed the same thing,
+each hitting the same stale-local-tracking-ref wrinkle (container
+starts detached from `main`, N commits "behind" `origin/main` — always
+just prior runs' own already-pushed CLAUDE.md commits that a fresh
+`git fetch origin main` immediately resolves), fixed each time with
 `git fetch origin main && git checkout main && git merge --ff-only
-origin/main`. Both runs: `get_session` on the reader
+origin/main`. Every run: `get_session` on the reader
 (`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
 `post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded there, so both
-skipped firing a fresh `trig_01MJLugzQoHgH1ekoym3MimY` poke per standing
-guidance (reader not gone/unresponsive, no 9th PR added). This session's
-own `gh auth status` still fails (`GH_TOKEN` invalid) on every check —
-unchanged and moot, nothing OPEN to heal. No push notification sent on
-either run (already notified once on 2026-11-22; nothing has changed
-since).
+merged; no sibling to relay to"), no newer run recorded there, so all
+three skipped firing a fresh `trig_01MJLugzQoHgH1ekoym3MimY` poke per
+standing guidance (reader not gone/unresponsive, no 9th PR added). This
+session's own `gh auth status` still fails (`GH_TOKEN` invalid) on every
+check — unchanged and moot, nothing OPEN to heal. No push notification
+sent on any run (already notified once on 2026-11-22; nothing has
+changed since).
 
 **Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
