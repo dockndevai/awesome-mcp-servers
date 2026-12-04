@@ -233,38 +233,26 @@ since (now ~90+ runs): all 8 PRs (13310, 13896, 13897, 13900, 13901,
 13903, 13904, 14166) remain CLOSED/MERGED — terminal, irreversible
 state.**
 
-### Status 2026-12-04: no change
+### Status 2026-12-04: 3 runs, no change (compressed log)
 
-This run reconfirmed the same thing: container started detached from
-`main`, 1 commit behind `origin/main` (the prior run's own CLAUDE.md
-commit) — fixed with `git fetch origin main && git checkout main && git
-merge --ff-only origin/main`. `get_session` on the reader
-(`session_011UANak9dBp3D9jvWATUp2k`) still returns the identical terminal
-`post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed and
-merged; no sibling to relay to"), no newer run recorded. Skipped firing a
-fresh poke per standing guidance (reader not gone/unresponsive, no 9th PR
-added). This session's own `gh auth status` still fails (`GH_TOKEN`
-invalid) — unchanged and moot, nothing OPEN to heal. No push notification
-sent (already notified once on 2026-11-22; nothing has changed since).
-This run also compressed the 2026-11-12 through 2026-12-03 entries above
-into one block to keep this log from growing unbounded.
-
-**Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
-13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
-irreversible state.**
-
-### Status 2026-12-04 (later run, same day): no change
-
-Later run same day. Same detached-HEAD wrinkle (1 commit behind
-`origin/main`, this file's own prior-run commit) — fixed the same way.
-`get_session` on the reader (`session_011UANak9dBp3D9jvWATUp2k`) still
-returns the identical terminal `post_turn_summary` dated 2026-11-10; no
-newer run recorded, so no fresh poke fired per standing guidance. This
-session's own `gh auth status` still fails (`GH_TOKEN` invalid) and
-`gh api repos/punkpeye/awesome-mcp-servers/pulls/13310` still 403's with
+All three scheduled runs on 2026-12-04 reconfirmed the same thing: the
+container started in a detached-`HEAD` state, 1 (or a few) commits behind
+`origin/main` (always just this file's own already-pushed prior-run
+commits) — fixed each time with `git fetch origin main && git checkout
+main && git merge --ff-only origin/main`, always cleanly, no real
+divergence. `get_session` on the reader
+(`session_011UANak9dBp3D9jvWATUp2k`) kept returning the identical
+terminal `post_turn_summary` dated 2026-11-10 ("all 8 PRs checked: closed
+and merged; no sibling to relay to"), no newer run ever recorded, so
+every run skipped firing a fresh `trig_01MJLugzQoHgH1ekoym3MimY` poke per
+standing guidance (reader not gone/unresponsive, no 9th PR added). This
+session's own `gh auth status` kept failing (`GH_TOKEN` invalid) and
+`gh api repos/punkpeye/awesome-mcp-servers/pulls/13310` kept 403'ing with
 the usual repo-not-configured message — unchanged and moot, nothing OPEN
-to heal. No push notification sent (already notified once on 2026-11-22;
-nothing has changed since).
+to heal. No push notification sent on any of the three runs (already
+notified once on 2026-11-22; nothing has changed since). The last of the
+three runs compressed its own and the prior same-day entry into this one
+block to keep the log from growing unbounded.
 
 **Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
