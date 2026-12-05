@@ -258,25 +258,27 @@ block to keep the log from growing unbounded.
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
 irreversible state.**
 
-### Status 2026-12-05: 2 runs, no change (compressed log)
+### Status 2026-12-05: 3 runs, no change (compressed log)
 
-Both scheduled runs on 2026-12-05 reconfirmed the same thing. First run:
-git was clean and already on `main`/`origin/main` (no detached `HEAD` to
-fix). Second run: container started in a detached `HEAD` state, 1 commit
-behind `origin/main` (the first run's own already-pushed log commit) —
-fixed with `git fetch origin main && git checkout main && git merge
---ff-only origin/main`, cleanly, no real divergence. Both runs:
-`get_session` on the reader (`session_011UANak9dBp3D9jvWATUp2k`) still
-returned the identical terminal `post_turn_summary` dated 2026-11-10
-("all 8 PRs checked: closed and merged; no sibling to relay to"), no
-newer run recorded, so both skipped firing a fresh
+All three scheduled runs on 2026-12-05 reconfirmed the same thing. First
+run: git was clean and already on `main`/`origin/main` (no detached
+`HEAD` to fix). Second and third runs: container started in a detached
+`HEAD` state, 1-2 commits behind `origin/main` (always just prior runs'
+own already-pushed log commits, which `git fetch` showed origin already
+had — a stale local ref, not unpushed work) — fixed each time with
+`git fetch origin main && git checkout main && git merge --ff-only
+origin/main`, cleanly, no real divergence. All three runs: `get_session`
+on the reader (`session_011UANak9dBp3D9jvWATUp2k`) still returned the
+identical terminal `post_turn_summary` dated 2026-11-10 ("all 8 PRs
+checked: closed and merged; no sibling to relay to"), no newer run
+recorded, so all three skipped firing a fresh
 `trig_01MJLugzQoHgH1ekoym3MimY` poke per standing guidance (reader not
 gone/unresponsive, no 9th PR added). This session's own `gh auth status`
-still fails (`GH_TOKEN` invalid) on both runs — unchanged and moot,
-nothing OPEN to heal. No push notification sent on either run (already
-notified once on 2026-11-22; nothing has changed since). The second run
-compressed both same-day entries into this one block to keep the log
-from growing unbounded.
+still fails (`GH_TOKEN` invalid) on all three runs — unchanged and moot,
+nothing OPEN to heal. No push notification sent on any run (already
+notified once on 2026-11-22; nothing has changed since). The third run
+compressed all three same-day entries into this one block to keep the
+log from growing unbounded.
 
 **Conclusion, unchanged since 2026-11-10: all 8 PRs (13310, 13896, 13897,
 13900, 13901, 13903, 13904, 14166) remain CLOSED/MERGED — terminal,
